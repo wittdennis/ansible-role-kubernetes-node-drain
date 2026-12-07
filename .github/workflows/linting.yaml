@@ -5,4 +5,4 @@ on:
 
 jobs:
   ansible-lint:
-    uses: wittdennis/pipelines/.github/workflows/ansible-lint.yaml@d82d26bcdaa619db8b6465528aa6caed6c62bd98 # 2.0.78
+    uses: wittdennis/pipelines/.github/workflows/ansible-lint.yaml@a54c2c1053e43ad2d64acad1e8ce48d560d6a571 # 2.0.79
